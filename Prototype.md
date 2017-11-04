@@ -12,9 +12,10 @@ Display
 Technical Set
 - Spring Boot
 - MySQL
- - user_history
+  - user_history
+  - user_identity
 - Display
- - Jquery 
- - React.JS or jQuery or AngularJs 
- - Google Chart : https://developers.google.com/chart/interactive/docs/gallery/barchart
- - Web MVC : https://www.google.co.kr/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0ahUKEwjfuebUmqTXAhWGJJQKHdOkA6MQFggnMAA&url=https%3A%2F%2Fspring.io%2Fguides%2Fgs%2Fserving-web-content%2F&usg=AOvVaw0mpTU9FuI4ykfo19eSzpCU
+  - Jquery 
+  - React.JS or jQuery or AngularJs 
+  - Google Chart : https://developers.google.com/chart/interactive/docs/gallery/barchart
+  - Web MVC : https://spring.io/guides/gs/serving-web-content/
